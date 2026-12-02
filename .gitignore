@@ -1,0 +1,19 @@
+*.iml
+.gradle/
+.idea/
+.DS_Store
+/build
+*/build/
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+keystore.properties
+*.jks
+*.keystore
+build-out.txt
+build-err.txt
+
+# The SDK AAR is distributed separately — see libs/README.md
+libs/*.aar
+.identixia/
